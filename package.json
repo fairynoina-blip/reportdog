@@ -1,0 +1,8 @@
+{
+  "name": "k9-monthly-team",
+  "version": "2.1.0",
+  "private": true,
+  "engines":{"node":">=22"},
+  "dependencies":{"google-auth-library":"^9.15.1"},
+  "scripts":{"test":"node tests/test.cjs"}
+}
